@@ -1,0 +1,74 @@
+# =====================================================================
+# Q-Core Tycoon Number — package .gitignore
+#
+# IMPORTANT: keep `.meta` files tracked. Unity uses them to map files
+# → GUIDs, and missing meta files break asset references in any project
+# that consumes the package.
+# =====================================================================
+
+# --- OS junk ---------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Icon?
+._*
+
+# --- IDE / editor folders -------------------------------------------
+.vs/
+.idea/
+.vscode/
+.fleet/
+*.swp
+*.swo
+*~
+
+# --- Generated solution / project files ------------------------------
+*.csproj
+*.sln
+*.user
+*.userosscache
+*.suo
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- If anyone runs Unity on the package dir directly, ignore the
+#     project artifacts that get sprinkled around. -------------------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# --- Python venv used by the coefficient generator -------------------
+Tools/gen_coeffs/.venv/
+Tools/gen_coeffs/__pycache__/
+*.pyc
+
+# --- Node modules used by the parity generator -----------------------
+Tools/gen_parity_cases/node_modules/
+Tools/gen_parity_cases/package-lock.json
+
+# --- Build outputs ---------------------------------------------------
+*.dll
+*.so
+*.dylib
+*.exe
+
+# --- Crash logs, profiler captures -----------------------------------
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.ipa

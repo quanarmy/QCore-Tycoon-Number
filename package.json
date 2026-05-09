@@ -1,0 +1,28 @@
+{
+  "name": "com.qcore.tycoonnumber",
+  "version": "0.6.1",
+  "displayName": "Q-Core Tycoon Number",
+  "description": "Big number type for tycoon/idle games. Port of break_eternity.js to C#/Unity. Supports tetration up to 10^^1e308. Bit-exact deterministic across devices. Optional ZString integration for zero-alloc TextMeshPro updates.",
+  "unity": "2022.3",
+  "keywords": [
+    "tycoon",
+    "idle",
+    "big-number",
+    "math",
+    "deterministic",
+    "break_eternity"
+  ],
+  "author": {
+    "name": "Q-Core",
+    "email": "nguyenquana4@gmail.com"
+  },
+  "license": "MIT",
+  "type": "library",
+  "samples": [
+    {
+      "displayName": "Tycoon Basics",
+      "description": "Minimal tycoon UI showing money + income with TycoonNumber",
+      "path": "Samples~/TycoonBasics"
+    }
+  ]
+}

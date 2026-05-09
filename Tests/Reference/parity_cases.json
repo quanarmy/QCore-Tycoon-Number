@@ -1,0 +1,19 @@
+[
+  { "op": "add",     "a": "1",          "b": "2",      "expected": "3" },
+  { "op": "add",     "a": "1e100",      "b": "1e100",  "expected": "2e+100" },
+  { "op": "add",     "a": "1e500",      "b": "1e499",  "expected": "1.1e+500" },
+  { "op": "sub",     "a": "10",         "b": "3",      "expected": "7" },
+  { "op": "sub",     "a": "1e500",      "b": "1e499",  "expected": "9e+499" },
+  { "op": "mul",     "a": "2",          "b": "3",      "expected": "6" },
+  { "op": "mul",     "a": "1e150",      "b": "1e200",  "expected": "1e+350" },
+  { "op": "div",     "a": "1e500",      "b": "1e100",  "expected": "1e+400" },
+  { "op": "pow",     "a": "2",          "b": "10",     "expected": "1024" },
+  { "op": "pow",     "a": "10",         "b": "100",    "expected": "1e+100" },
+  { "op": "log10",   "a": "1e500",                     "expected": "500" },
+  { "op": "sqrt",    "a": "100",                       "expected": "10" },
+  { "op": "sqrt",    "a": "1e500",                     "expected": "1e+250" },
+  { "op": "abs",     "a": "-1e100",                    "expected": "1e+100" },
+  { "op": "recip",   "a": "10",                        "expected": "0.1" },
+  { "op": "tetrate", "a": "2",          "b": "3",      "expected": "16" },
+  { "op": "tetrate", "a": "3",          "b": "3",      "expected": "7625597484987" }
+]
