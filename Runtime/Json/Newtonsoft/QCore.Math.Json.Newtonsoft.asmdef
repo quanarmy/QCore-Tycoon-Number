@@ -1,0 +1,25 @@
+{
+    "name": "QCore.Math.Json.Newtonsoft",
+    "rootNamespace": "QCore.Math.Json",
+    "references": [
+        "QCore.Math",
+        "Newtonsoft.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "QCORE_HAS_NEWTONSOFT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.nuget.newtonsoft-json",
+            "expression": "3.0.0",
+            "define": "QCORE_HAS_NEWTONSOFT"
+        }
+    ],
+    "noEngineReferences": false
+}

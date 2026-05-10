@@ -3,6 +3,49 @@
 All notable changes to this package are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.6.3] — 2026-05-09 — ZString / TMP / Newtonsoft soft-dep fix
+
+### Fixed
+
+- `error CS0246: 'Cysharp' could not be found` when ZString **was** installed.
+  Root cause: `versionDefines` in an asmdef only sets a compile-time symbol
+  — it does **not** add an assembly reference. The integration files were
+  being compiled (because the symbol got set) but couldn't see the actual
+  ZString assembly.
+- `error CS1657: Cannot use 'sb' as a ref or out value because it is a
+  'using variable'` in the ZString / TMP extension methods. Replaced
+  `using var sb = ZString.CreateStringBuilder()` with manual try/finally
+  so the builder can be passed by `ref` to `AppendTo` while still
+  guaranteeing `Dispose()` runs (even on exception or early return).
+  IL is equivalent to the original `using var` form — same pool lifetime,
+  same allocation behaviour.
+
+### Changed (asmdef restructure)
+
+Each optional integration now lives in its own assembly definition with
+both `defineConstraints` (so the asmdef is skipped when the dependency
+isn't installed) AND explicit `references` (so the assembly resolves
+correctly when the dependency IS installed):
+
+- New `Runtime/Integration/ZString/QCore.Math.Integration.ZString.asmdef`
+  — references `ZString`. Activated when `com.cysharp.zstring` is present.
+- New `Runtime/Integration/TMP/QCore.Math.Integration.TMP.asmdef`
+  — references `ZString` + `Unity.TextMeshPro`. Activated when both
+  `com.cysharp.zstring` AND `com.unity.textmeshpro` are present.
+- New `Runtime/Json/Newtonsoft/QCore.Math.Json.Newtonsoft.asmdef`
+  — references `Newtonsoft.Json`. Activated when
+  `com.unity.nuget.newtonsoft-json` is present.
+
+The corresponding old paths under `Runtime/Integration/` and
+`Runtime/Json/` now contain a stub comment pointing to the new location.
+
+### Migration (no consumer-side changes needed)
+
+`using QCore.Math;` still surfaces all the integration extension methods
+because the namespace is unchanged — only the assembly boundary moved.
+Code that called `moneyLabel.SetText(player.Money, prefix: "$ ")` keeps
+working as-is.
+
 ## [0.6.1] — 2026-05-09 — Local-install bugfixes
 
 ### Fixed

@@ -1,0 +1,25 @@
+{
+    "name": "QCore.Math.Integration.ZString",
+    "rootNamespace": "QCore.Math",
+    "references": [
+        "QCore.Math",
+        "ZString"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "QCORE_HAS_ZSTRING"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.cysharp.zstring",
+            "expression": "2.6.0",
+            "define": "QCORE_HAS_ZSTRING"
+        }
+    ],
+    "noEngineReferences": false
+}

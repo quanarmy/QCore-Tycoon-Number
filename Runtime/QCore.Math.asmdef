@@ -9,22 +9,6 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "com.cysharp.zstring",
-            "expression": "2.6.0",
-            "define": "QCORE_HAS_ZSTRING"
-        },
-        {
-            "name": "com.unity.textmeshpro",
-            "expression": "3.0.6",
-            "define": "QCORE_HAS_TMP"
-        },
-        {
-            "name": "com.unity.nuget.newtonsoft-json",
-            "expression": "3.0.0",
-            "define": "QCORE_HAS_NEWTONSOFT"
-        }
-    ],
+    "versionDefines": [],
     "noEngineReferences": false
 }

@@ -1,0 +1,33 @@
+{
+    "name": "QCore.Math.Integration.TMP",
+    "rootNamespace": "QCore.Math",
+    "references": [
+        "QCore.Math",
+        "QCore.Math.Integration.ZString",
+        "ZString",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "QCORE_HAS_ZSTRING",
+        "QCORE_HAS_TMP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.cysharp.zstring",
+            "expression": "2.6.0",
+            "define": "QCORE_HAS_ZSTRING"
+        },
+        {
+            "name": "com.unity.textmeshpro",
+            "expression": "3.0.6",
+            "define": "QCORE_HAS_TMP"
+        }
+    ],
+    "noEngineReferences": false
+}
