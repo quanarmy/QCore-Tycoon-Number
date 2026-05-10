@@ -56,14 +56,14 @@ In **Unity → Window → Package Manager** press **+ → Add package from git U
 and paste:
 
 ```
-https://github.com/quanarmy/Q-Core-Tycoon-Number.git
+https://github.com/quanarmy/QCore-Tycoon-Number.git
 ```
 
 Or pin a specific tag / branch:
 
 ```
-https://github.com/quanarmy/Q-Core-Tycoon-Number.git#v0.6.1
-https://github.com/quanarmy/Q-Core-Tycoon-Number.git#main
+https://github.com/quanarmy/QCore-Tycoon-Number.git#v0.6.1
+https://github.com/quanarmy/QCore-Tycoon-Number.git#main
 ```
 
 Or edit `Packages/manifest.json` directly:
@@ -71,7 +71,7 @@ Or edit `Packages/manifest.json` directly:
 ```json
 {
   "dependencies": {
-    "com.qcore.tycoonnumber": "https://github.com/quanarmy/Q-Core-Tycoon-Number.git#v0.6.1"
+    "com.qcore.tycoonnumber": "https://github.com/quanarmy/QCore-Tycoon-Number.git#v0.6.1"
   }
 }
 ```
